@@ -14,7 +14,6 @@ export default function HomePage() {
       <About />
       <Services />
       <Portfolio />
-      <Testimonials />
       <Pricing />
       <BlogPreview />
       <Contact />

@@ -4,7 +4,7 @@ export const pricingTiers: PricingTier[] = [
   {
     id: "basic",
     name: "Starter",
-    price: "$499",
+    price: "$99",
     description: "Perfect for freelancers, coaches, and small businesses needing a strong online presence.",
     features: [
       "1–3 page responsive website",
@@ -19,7 +19,7 @@ export const pricingTiers: PricingTier[] = [
   {
     id: "standard",
     name: "Professional",
-    price: "$1,299",
+    price: "$299",
     description: "For growing businesses that need a feature-rich site with animations and integrations.",
     features: [
       "Up to 8 custom pages",
@@ -36,7 +36,7 @@ export const pricingTiers: PricingTier[] = [
   {
     id: "premium",
     name: "Enterprise",
-    price: "$2,999+",
+    price: "$499",
     description: "Full-scale solutions with AI features, automation, and ongoing partnership.",
     features: [
       "Unlimited pages & features",
